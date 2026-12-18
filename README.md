@@ -31,4 +31,4 @@ An archival mirror of **PS5_Lichii** by **Mihawk_99** (Alpha 2 / v0.2.0).
 ## Mirrors
 
 * **GitHub:** [kagemonster87/PS5_Lichii-Archive](https://github.com/kagemonster87/PS5_Lichii-Archive)
-* **GitLab:** [The Archivists / P5NS2](https://gitlab.com/the-archivists/p5ns2/p5ns2) (Privated For Now)
+* **GitLab:** [The Archivists / P5NS2](https://gitlab.com/the-archivists/p5ns2/p5ns2)
