@@ -20,6 +20,8 @@ An archival mirror of **PS5_Lichii** by **Mihawk_99** (Alpha 2 / v0.2.0).
 
 **A:** If Mihawk Gives Permission Or If PS5 Lichii Is Considered Obsolete.
 
+### Q: UPDATE: Mariachii Is Dropping Today, Stay Tuned For A Archive Of That Soon!
+
 ## Archived Versions
 
 | Version | Release Date | Notes |
